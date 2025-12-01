@@ -1,0 +1,64 @@
+Slowking-Galar @ Assault Vest  
+Ability: Regenerator  
+Tera Type: Poison  
+EVs: 252 HP / 140 Def / 116 SpD  
+Bold Nature  
+- Sludge Bomb  
+- Future Sight  
+- Flamethrower  
+- Earthquake  
+
+Corviknight @ Leftovers  
+Ability: Pressure  
+Tera Type: Flying  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+IVs: 0 Atk  
+- Body Press  
+- Iron Defense  
+- Defog  
+- Roost  
+
+Clefable @ Leftovers  
+Ability: Unaware  
+Tera Type: Fairy  
+EVs: 252 HP / 248 Def / 8 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Moonblast  
+- Calm Mind  
+- Wish  
+- Thunder Wave  
+
+Toxapex @ Black Sludge  
+Ability: Regenerator  
+Tera Type: Poison  
+EVs: 252 HP / 252 Def / 4 SpD  
+Relaxed Nature  
+IVs: 0 Spe  
+- Chilling Water  
+- Poison Jab  
+- Recover  
+- Haze  
+
+Chansey (F) @ Eviolite  
+Ability: Natural Cure  
+Tera Type: Normal  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+IVs: 0 Atk  
+- Seismic Toss  
+- Soft-Boiled  
+- Thunder Wave  
+- Stealth Rock  
+
+Amoonguss @ Black Sludge  
+Ability: Regenerator  
+Tera Type: Grass  
+EVs: 252 HP / 172 Def / 84 SpD  
+Relaxed Nature  
+IVs: 0 Atk  
+- Foul Play  
+- Clear Smog  
+- Synthesis  
+- Protect  

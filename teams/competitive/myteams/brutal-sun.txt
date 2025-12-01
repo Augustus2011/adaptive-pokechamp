@@ -1,0 +1,62 @@
+Great Bait (Torkoal) @ Heat Rock  
+Ability: Drought  
+Shiny: Yes  
+Tera Type: Flying  
+EVs: 104 HP / 252 SpA / 152 SpD  
+Quiet Nature  
+- Eruption  
+- Overheat  
+- Earthquake  
+- Rapid Spin  
+
+BRUTE FORCE (Brute Bonnet) @ Loaded Dice  
+Ability: Protosynthesis  
+Tera Type: Fire  
+EVs: 132 HP / 252 Atk / 124 Spe  
+Adamant Nature  
+- Bullet Seed  
+- Sucker Punch  
+- Tera Blast  
+- Growth  
+
+Shark (Walking Wake) @ Assault Vest  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 12 HP / 244 SpA / 252 Spe  
+Timid Nature  
+- Hydro Steam  
+- Draco Meteor  
+- Flamethrower  
+- Flip Turn  
+
+Witch (Hatterene) @ Eject Button  
+Ability: Magic Bounce  
+Shiny: Yes  
+Tera Type: Steel  
+EVs: 216 HP / 124 Def / 36 SpA / 132 Spe  
+Bold Nature  
+- Healing Wish  
+- Psychic Noise  
+- Dazzling Gleam  
+- Nuzzle  
+
+Storm (Thundurus-Therian) (M) @ Choice Specs  
+Ability: Volt Absorb  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Thunderbolt  
+- Volt Switch  
+- Weather Ball  
+- Grass Knot  
+
+Knight (Ceruledge) @ Focus Sash  
+Ability: Weak Armor  
+Tera Type: Ghost  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Bitter Blade  
+- Shadow Sneak  
+- Poltergeist  

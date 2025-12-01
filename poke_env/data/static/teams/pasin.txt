@@ -1,0 +1,59 @@
+Tornadus-Therian @ Heavy-Duty Boots  
+Ability: Regenerator  
+Shiny: Yes  
+Tera Type: Steel  
+EVs: 240 SpA / 252 SpD  
+Serious Nature  
+- Rain Dance  
+- U-turn  
+- Knock Off  
+- Bleakwind Storm  
+
+Ting-Lu @ Leftovers  
+Ability: Vessel of Ruin  
+Tera Type: Poison  
+EVs: 148 HP / 144 Def  
+- Stealth Rock  
+- Ruination  
+- Whirlwind  
+- Earthquake  
+
+Skarmory @ Rocky Helmet  
+Ability: Keen Eye  
+Tera Type: Fighting  
+EVs: 252 Atk / 164 SpA  
+IVs: 0 Atk  
+- Body Press  
+- Spikes  
+- Roost  
+- Iron Defense  
+
+Deoxys-Speed @ Life Orb  
+Ability: Pressure  
+Tera Type: Psychic  
+EVs: 4 HP / 252 SpA / 240 Spe  
+IVs: 0 Atk  
+- Nasty Plot  
+- Expanding Force  
+- Focus Blast  
+- Thunderbolt  
+
+Iron Valiant @ Choice Specs  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 252 SpA / 236 Spe  
+IVs: 0 Atk  
+- Moonblast  
+- Psyshock  
+- Shadow Ball  
+- Thunderbolt  
+
+Corviknight @ Rocky Helmet  
+Ability: Pressure  
+Tera Type: Dragon  
+EVs: 236 HP / 252 SpD  
+- Defog  
+- Roost  
+- Brave Bird  
+- U-turn  
+
