@@ -1,4 +1,4 @@
-# Pokémon Champion
+# adaptive-pokechamp
 <!-- project badges -->
 
 [![Source Code](https://img.shields.io/badge/Code-GitHub-black?logo=github&logoColor=white&style=flat)](https://github.com/sethkarten/pokechamp)
@@ -117,6 +117,7 @@ python scripts/battles/showdown_ladder.py --USERNAME $USERNAME --PASSWORD $PASSW
 
 
 ## 🙏 Acknowledgments
+thank you dr.nutchanon yongsatianchot and natthasit wongprang for their apis
 
 ## 📖 Citation
 
